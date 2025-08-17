@@ -1,6 +1,6 @@
 import React from 'react'
 import './Hero.css'
-import profile_ing from '../../assets/profile_ing.svg'
+import profile_ing from '../../assets/Profile_ing.svg'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
 const Hero = () => {
   return (
