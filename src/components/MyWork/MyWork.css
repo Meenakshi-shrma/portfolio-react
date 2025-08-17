@@ -1,0 +1,358 @@
+/* /* .mywork {
+  background-color: #111;
+  padding: 60px 80px;
+  text-align: center;
+  color: white;
+}
+
+.mywork-title {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 50px;
+}
+
+.mywork-title h1 {
+  font-size: 45px;
+  font-weight: 700;
+  z-index: 2;
+  position: relative;
+}
+
+.mywork-title img {
+  position: absolute;
+  width: 160px;
+  right: -60px;
+  top: -20px;
+  z-index: 1;
+}
+
+
+.mywork-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+
+.mywork-container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;  
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.mywork-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  border: 4px solid #ff00ff;
+  transition: 0.3s;
+}
+
+.mywork-showmore {
+  margin-top: 20px;
+}
+
+.mywork-showmore p {
+  display: inline-flex;
+    align-items: center;
+   gap: 10px;
+  padding: 12px 30px;
+  border: 2px solid #fff;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+
+.mywork-showmore p img {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.mywork-showmore p:hover {
+  background: #fff;
+  color: #111;
+}
+
+
+.mywork-showmore p:hover img {
+  transform: translateX(5px); 
+} */
+
+
+
+/* .mywork {
+  background-color: #111; 
+  padding: 60px 80px;
+  text-align: center;
+  color: white;
+}
+
+
+.mywork-title {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 50px;
+}
+
+.mywork-title h1 {
+  font-size: 45px;
+  font-weight: 700;
+  z-index: 2;
+  position: relative;
+}
+
+.mywork-title img {
+  position: absolute;
+  width: 160px;
+  right: -60px;
+  top: -20px;
+  z-index: 1;
+}
+
+
+.mywork-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.mywork-container img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;  
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.mywork-container img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  border: 4px solid #ff00ff;
+  transition: 0.3s;
+}
+
+
+.mywork-showmore {
+  margin-top: 20px;
+}
+
+.mywork-showmore p {
+  display: inline-flex;      
+  align-items: center;       
+  gap: 10px;                 
+  border: 2px solid #fff;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+.mywork-showmore p img {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.mywork-showmore p:hover {
+  background: #fff;
+  color: #111;
+}
+
+.mywork-showmore p:hover img {
+  transform: translateX(5px); 
+}
+
+
+.mywork-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  cursor: pointer;
+}
+
+.mywork-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;
+  transition: transform 0.3s ease;
+}
+
+.mywork-card:hover img {
+  transform: scale(1.1);
+}
+
+.mywork-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  transition: opacity 0.3s ease;
+  border-radius: 16px;
+}
+
+.mywork-card:hover .mywork-overlay {
+  opacity: 1;
+}
+
+.mywork-overlay p {
+  font-size: 16px;
+  line-height: 1.4;
+} */ 
+.mywork {
+  background-color: #111; /* Dark background */
+  padding: 60px 80px;
+  text-align: center;
+  color: white;
+}
+
+.mywork-title {
+  position: relative;
+  display: inline-block;
+  margin-bottom: 50px;
+}
+
+.mywork-title h1 {
+  font-size: 45px;
+  font-weight: 700;
+  z-index: 2;
+  position: relative;
+}
+
+.mywork-title img {
+  position: absolute;
+  width: 160px;
+  right: -60px;
+  top: -20px;
+  z-index: 1;
+}
+
+/* Container for projects */
+.mywork-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+  gap: 40px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+/* Project card wrapper */
+.mywork-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+/* Project images */
+.mywork-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 16px;  
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.mywork-card img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  border: 4px solid #ff00ff;
+  transition: 0.3s;
+}
+
+/* Overlay for description */
+.mywork-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(45deg, #3d0028 , #582300);
+  color: #fff;
+  opacity: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  transition: opacity 0.3s ease;
+  border-radius: 16px;
+  overflow-y: auto;
+  white-space: normal;
+}
+
+.mywork-card:hover .mywork-overlay {
+  opacity: 1;
+}
+
+.mywork-overlay p {
+  font-size: 16px;
+  line-height: 1.6;
+  word-break: break-word;
+  max-height: 100%;
+  overflow-y: auto; 
+  padding: 10px;
+}
+
+/* Show More button */
+.mywork-showmore {
+  margin-top: 20px;
+}
+
+.mywork-showmore p {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 30px;
+  border: 2px solid ;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.mywork-showmore p img {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.mywork-showmore p:hover {
+  background: #fff;
+  color: #111;
+}
+
+.mywork-showmore p:hover img {
+  transform: translateX(5px);
+}
+
+

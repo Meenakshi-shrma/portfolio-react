@@ -1,0 +1,118 @@
+
+.hero {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+}
+
+.hero img {
+    margin-top: 60px;
+    width: 250px;   
+    height: 250px;  
+    object-fit: cover; 
+    border-radius: 50%; 
+}
+
+.hero h1 {
+    text-align: center;
+    width: 70%;
+    font-size: 60px;
+    font-weight: 500;
+}
+
+.hero h1 span {
+    background: linear-gradient(270deg, #DF8908 10%, #B415FF 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    width: 50%;
+    text-align: center;
+    font-size: 24px;
+    line-height: 40px;
+}
+
+.hero-action {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    font-size: 24px;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+
+.hero-connect {
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 25px;
+    background: linear-gradient(264deg, #DF8908 -5.09%, #B415FF 106.28%);
+    cursor: pointer;
+}
+
+
+.hero-resume {
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 24px;
+    border: 2px solid #fff;
+    cursor: pointer;
+}
+
+.hero-connect:hover {
+    border: 2px solid white;
+}
+
+.hero-resume:hover {
+    border-color: #B415FF;
+}
+
+
+/*  RESPONSIVE BREAKPOINTS */
+
+
+/* Tablet view */
+@media (max-width: 1024px) {
+    .hero h1 {
+        font-size: 48px;
+        width: 80%;
+    }
+    .hero p {
+        width: 70%;
+        font-size: 20px;
+        line-height: 32px;
+    }
+    .hero img {
+        width: 220px;
+        height: 220px;
+    }
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 32px;
+        width: 90%;
+    }
+    .hero p {
+        width: 90%;
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .hero img {
+        width: 180px;
+        height: 180px;
+    }
+    .hero-action {
+        flex-direction: column;
+        gap: 15px;
+        font-size: 18px;
+    }
+    .hero-connect, 
+    .hero-resume {
+        width: 180px;
+        text-align: center;
+    }
+}
